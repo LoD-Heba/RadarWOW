@@ -121,6 +121,10 @@ La licencia se comprueba sin conexión y sigue valiendo en las versiones siguien
 
 | Qué pasa | Qué hacer |
 |---|---|
+| Sale «Windows protegió su PC» | Aparece porque el programa no lleva certificado de editor. Si lo bajaste de esta página, pulsa **Más información** y después **Ejecutar de todas formas**. |
+| No se abre en Windows 7 u 8 | No es compatible. Necesita Windows 10 u 11. |
+| «Cliente incompatible» | Tu WoW es de otra versión o de 64 bits. El radar solo funciona con el 3.3.5a, build 12340, de 32 bits: en la pantalla de inicio del juego suele poner «3.3.5 (12340)» abajo a la izquierda. |
+| «WoW se abrió como administrador» | Cierra RadarWOW y ábrelo con clic derecho > **Ejecutar como administrador**. |
 | No aparece WoW | Entra con un personaje y pulsa **Actualizar**. Comprueba que el cliente es el 3.3.5a, build 12340. Si el `.exe` tiene otro nombre, usa **Buscar ejecutable**. |
 | Falta una DLL o falla la integridad | Extrae otra vez el zip completo. No mezcles archivos de versiones distintas ni borres `radar.integrity`. |
 | No se ven los marcadores 3D | Pon WoW en ventana o en ventana maximizada. Después revisa los filtros en **Ajustes > Rastreo > Capa 3D**. |
